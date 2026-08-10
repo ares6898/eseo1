@@ -23,6 +23,9 @@ const REFRACTIVE_OPTIONS = ["1.50", "1.60", "1.67", "1.74"];
    - 제품 추가 / 제거도 여기서 관리하면 됨
    ========================================================= */
 const CATEGORY_GROUPS = {
+	
+	
+	
   바리락스: [
     { name: "XRFit", variant: "기본" },
     { name: "XR", variant: "기본" },
@@ -59,12 +62,7 @@ const CATEGORY_GROUPS = {
 	{ name: "E1", variant: "기본" },
   ],
   
-  이노티PB: [
-    { name: "PB마스터형", variant: "기본" },
-    { name: "PB프리미엄", variant: "기본" },
-    { name: "PB고급형", variant: "기본" },
-    { name: "PB기본형", variant: "기본" },
-  ],
+  
   
   
   
@@ -95,34 +93,53 @@ const CATEGORY_GROUPS = {
 const DATABASE_OPTIONS = [
 
 {
+    key: "ino",
+    title: "이천점 VIP 프로모션",
+    desc: "65세, 하이닉스, 공무원, 비테스코",
+    color:
+      "bg-red-100 border-red-300 text-red-900 hover:bg-red-200 hover:border-red-400",
+  },
+
+
+{
+    key: "VN",
+    title: "니콘 PB",
+    desc: "balance + soft design",
+    color:
+      "bg-yellow-100 border-yellow-300 text-yellow-900 hover:bg-yellow-200 hover:border-yellow-400",
+  },
+
+
+
+{
     key: "H",
-    title: "Pro-HO only",
+    title: "호야",
     desc: "soft design + balance design",
     color:
       "bg-blue-100 border-blue-300 text-blue-900 hover:bg-blue-200 hover:border-blue-400",
   },
 	
+   
   {
     key: "VEP",
-    title: "Pro-V+PB",
+    title: "바리락스 PB",
     desc: "balance design",
     color:
       "bg-red-100 border-red-300 text-red-900 hover:bg-red-200 hover:border-red-400",
   },
+  
+  
   {
     key: "VH",
-    title: "Pro-HO+PB",
+    title: "호야 PB",
     desc: "soft + hard design",
     color:
       "bg-emerald-100 border-emerald-300 text-emerald-900 hover:bg-emerald-200 hover:border-emerald-400",
   },
-  {
-    key: "VN",
-    title: "Pro-V+N only",
-    desc: "balance + soft design",
-    color:
-      "bg-yellow-100 border-yellow-300 text-yellow-900 hover:bg-yellow-200 hover:border-yellow-400",
-  },
+  
+ 
+  
+  
   
   
   
