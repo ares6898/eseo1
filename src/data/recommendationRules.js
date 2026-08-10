@@ -13,9 +13,9 @@ export const RECOMMENDATION_RULES = {
     low: {
       heavy: [
 	  { name: "E3", variant: "기본" },
-   
-        { name: "와이드Z", variant: "기본" },
-		     { name: "피지오", variant: "기본" },
+      { name: "E4", variant: "기본" },
+      { name: "와이드Z", variant: "기본" },
+		     
 		
 		
       ],
@@ -34,9 +34,10 @@ export const RECOMMENDATION_RULES = {
     },
     mid: {
       heavy: [
-	  
+		  
+		{ name: "E4", variant: "기본" },
         { name: "와이드Z", variant: "기본" },
-		 { name: "피지오", variant: "기본" },
+		{ name: "피지오", variant: "기본" },
         
 		
 		
@@ -63,7 +64,7 @@ export const RECOMMENDATION_RULES = {
 		
       ],
       normal: [
-	  { name: "E4", variant: "기본" },
+	    { name: "E4", variant: "기본" },
         { name: "E3", variant: "기본" },
         { name: "E2", variant: "기본" },
 		
