@@ -94,10 +94,18 @@ const DATABASE_OPTIONS = [
 
 {
     key: "ino",
-    title: "이천점 VIP 프로모션",
+    title: "이천점 VIP 저도수 프로모션",
     desc: "65세, 하이닉스, 공무원, 비테스코",
     color:
       "bg-red-100 border-red-300 text-red-900 hover:bg-red-200 hover:border-red-400",
+  },
+  
+  {
+    key: "inoh",
+    title: "이천점 VIP 고도수 프로모션",
+    desc: "65세, 하이닉스, 공무원, 비테스코",
+    color:
+      "bg-emerald-100 border-emerald-300 text-emerald-900 hover:bg-emerald-200 hover:border-emerald-400",
   },
 
 
