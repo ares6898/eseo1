@@ -9,6 +9,84 @@
    ========================================================= */
 export const RECOMMENDATION_RULES = {
 	
+	 ino: {
+    low: {
+      heavy: [
+	  { name: "E3", variant: "기본" },
+   
+        { name: "와이드Z", variant: "기본" },
+		     { name: "피지오", variant: "기본" },
+		
+		
+      ],
+      normal: [
+        
+        { name: "E2", variant: "기본" },
+		{ name: "E1", variant: "기본" },
+		
+      ],
+      light: [
+        
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
+		{ name: "국산실속형", variant: "C1" },
+      ],
+    },
+    mid: {
+      heavy: [
+	  
+        { name: "와이드Z", variant: "기본" },
+		 { name: "피지오", variant: "기본" },
+        
+		
+		
+      ],
+      normal: [
+        { name: "E3", variant: "기본" },
+        { name: "E2", variant: "기본" },
+		
+		
+      ],
+      light: [
+        { name: "E1", variant: "기본" },
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
+		{ name: "국산실속형", variant: "C1" },
+      ],
+    },
+    high: {
+      heavy: [
+        { name: "와이드Z", variant: "기본" },
+        { name: "피지오", variant: "기본" },
+		{ name: "XR", variant: "기본" },
+		
+		
+      ],
+      normal: [
+	  { name: "E4", variant: "기본" },
+        { name: "E3", variant: "기본" },
+        { name: "E2", variant: "기본" },
+		
+		
+      ],
+	  light: [
+        { name: "E1", variant: "기본" },
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
+		{ name: "국산실속형", variant: "C1" },
+      ],
+    },
+  },
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
  VEP: {
     low: {
       heavy: [
@@ -24,10 +102,9 @@ export const RECOMMENDATION_RULES = {
 		
       ],
       light: [
-        { name: "PB마스터형", variant: "기본" },
-		{ name: "PB프리미엄", variant: "기본" },
-		{ name: "PB고급형", variant: "기본" },
-		{ name: "PB기본형", variant: "기본" },
+        { name: "E1", variant: "기본" },
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
 		{ name: "국산실속형", variant: "C1" },
       ],
     },
@@ -45,10 +122,9 @@ export const RECOMMENDATION_RULES = {
 		
       ],
       light: [
-        { name: "PB마스터형", variant: "기본" },
-		{ name: "PB프리미엄", variant: "기본" },
-		{ name: "PB고급형", variant: "기본" },
-		{ name: "PB기본형", variant: "기본" },
+        { name: "E1", variant: "기본" },
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
 		{ name: "국산실속형", variant: "C1" },
       ],
     },
@@ -66,11 +142,11 @@ export const RECOMMENDATION_RULES = {
 		
       ],
       light: [
-        { name: "PB마스터형", variant: "기본" },
-		{ name: "PB프리미엄", variant: "기본" },
-		{ name: "PB고급형", variant: "기본" },
-		{ name: "PB기본형", variant: "기본" },
+        { name: "E1", variant: "기본" },
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
 		{ name: "국산실속형", variant: "C1" },
+		
       ],
     },
   },
@@ -210,10 +286,9 @@ export const RECOMMENDATION_RULES = {
         { name: "발란시스KR", variant: "기본" },
       ],
       light: [
-        { name: "PB마스터형", variant: "기본" },
-		{ name: "PB프리미엄", variant: "기본" },
-		{ name: "PB고급형", variant: "기본" },
-		{ name: "PB기본형", variant: "기본" },
+        { name: "E1", variant: "기본" },
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
 		{ name: "국산실속형", variant: "C1" },
       ],
     },
@@ -228,10 +303,9 @@ export const RECOMMENDATION_RULES = {
         { name: "발란시스KR", variant: "기본" },
       ],
       light: [
-        { name: "PB마스터형", variant: "기본" },
-		{ name: "PB프리미엄", variant: "기본" },
-		{ name: "PB고급형", variant: "기본" },
-		{ name: "PB기본형", variant: "기본" },
+        { name: "E1", variant: "기본" },
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
 		{ name: "국산실속형", variant: "C1" },
       ],
     },
@@ -246,10 +320,9 @@ export const RECOMMENDATION_RULES = {
         { name: "발란시스", variant: "기본" },
       ],
       light: [
-        { name: "PB마스터형", variant: "기본" },
-		{ name: "PB프리미엄", variant: "기본" },
-		{ name: "PB고급형", variant: "기본" },
-		{ name: "PB기본형", variant: "기본" },
+        { name: "E1", variant: "기본" },
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
 		{ name: "국산실속형", variant: "C1" },
 		
       ],
