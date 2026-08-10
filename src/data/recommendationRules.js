@@ -80,6 +80,75 @@ export const RECOMMENDATION_RULES = {
   },
 
 	
+	inoh: {
+    low: {
+      heavy: [
+	  { name: "E3H", variant: "기본" },
+      { name: "E4H", variant: "기본" },
+      { name: "와이드Z", variant: "기본" },
+		     
+		
+		
+      ],
+      normal: [
+        
+        { name: "E2H", variant: "기본" },
+		{ name: "E1", variant: "기본" },
+		
+      ],
+      light: [
+        
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
+		{ name: "국산실속형", variant: "C1" },
+      ],
+    },
+    mid: {
+      heavy: [
+		  
+		{ name: "E4H", variant: "기본" },
+        { name: "와이드Z", variant: "기본" },
+		{ name: "피지오", variant: "기본" },
+        
+		
+		
+      ],
+      normal: [
+        { name: "E3H", variant: "기본" },
+        { name: "E2H", variant: "기본" },
+		
+		
+      ],
+      light: [
+        { name: "E1", variant: "기본" },
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
+		{ name: "국산실속형", variant: "C1" },
+      ],
+    },
+    high: {
+      heavy: [
+        { name: "와이드Z", variant: "기본" },
+        { name: "피지오", variant: "기본" },
+		{ name: "XR", variant: "기본" },
+		
+		
+      ],
+      normal: [
+	    { name: "E4H", variant: "기본" },
+        { name: "E3H", variant: "기본" },
+        { name: "E2H", variant: "기본" },
+		
+		
+      ],
+	  light: [
+        { name: "E1", variant: "기본" },
+		{ name: "국산고급형", variant: "C6" },
+		{ name: "국산고급형", variant: "C4" },
+		{ name: "국산실속형", variant: "C1" },
+      ],
+    },
+  },
 	
 	
 	
