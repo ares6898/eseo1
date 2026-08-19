@@ -65,8 +65,8 @@ export default function PhotoLensPage() {
       value: {
         "1.56": { regular: "8만원", discount: "5.6만원" },
         "1.60": { regular: "11만원", discount: "7.7만원" },
-        "1.67": { regular: "18만원", discount: "12.6만원" },
-        "1.74": { regular: "30만원", discount: "21만원" }
+        "1.67": { regular: "-", discount: "12.6만원" },
+        "1.74": { regular: "-", discount: "21만원" }
       },
       label: "케미 원앤원",
       brandCode: "chemi11",
@@ -75,14 +75,14 @@ export default function PhotoLensPage() {
       tagline: "모노머 변색"
     },
     {
-      brand: "호야 센서티2",
+      brand: "케미 포토에이드",
       value: {
-        "1.56": { regular: "15만원", discount: "10만원" },
-        "1.60": { regular: "20만원", discount: "12만원" },
-        "1.67": { regular: "-", discount: "16만원" },
-        "1.74": { regular: "-", discount: "24만원" }
+        "1.56": { regular: "12만원", discount: "10만원" },
+        "1.60": { regular: "12만원", discount: "10만원" },
+        "1.67": { regular: "17만원", discount: "15만원" },
+        "1.74": { regular: "35만원", discount: "24만원" }
       },
-      label: "호야 하이럭스",
+      label: "케미 포토에이드",
       brandCode: "shi",
       icon: "⭐ 고기능",
       color: "purple",
@@ -91,9 +91,9 @@ export default function PhotoLensPage() {
     {
       brand: "호야 센서티2",
       value: {
-        "1.56": { regular: "20만원", discount: "12만원" },
-        "1.60": { regular: "30만원", discount: "17만원" },
-        "1.67": { regular: "34만원", discount: "19만원" },
+        "1.56": { regular: "20만원", discount: "16만원" },
+        "1.60": { regular: "30만원", discount: "24만원" },
+        "1.67": { regular: "34만원", discount: "27만원" },
         "1.74": { regular: "-", discount: "47.5만원" }
       },
       label: "호야 뉴럭스",
