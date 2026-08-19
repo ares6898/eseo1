@@ -130,7 +130,7 @@ const LensPopup = ({ brand, onClose }) => {
 	
 	
     chemi11: {
-      name: "케미 원앤원 - 국산 케미",
+      name: "케미 원앤원 - 국내 케미",
       logo: "/images/chemi-logo.jpg",
       image: "/photo/oneand.png",
       description: [
@@ -156,16 +156,16 @@ const LensPopup = ({ brand, onClose }) => {
 	
 	
 	shi: {
-      name: "센서티2 구면 - 일본 호야",
-      logo: "/images/hoya-logo.jpg",
-      image: "/images/sensity2.png",
+      name: "포토에이드 - 국내 케미",
+      logo: "/images/chemi-logo.jpg",
+      image: "/photo/photoA.jpg",
       description: [
         { icon: <Sparkles className="inline w-5 h-5 mr-1 text-blue-500" />, text: "변색속도 : ⭐⭐⭐ " },
         { icon: <Sparkles className="inline w-5 h-5 mr-1 text-blue-500" />, text: "변색농도 : ⭐⭐⭐ " },
-        { icon: <Sparkles className="inline w-5 h-5 mr-1 text-blue-500" />, text: "색상 : 그레이🖤, 브라운🤎, 그린💚" }
+        { icon: <Sparkles className="inline w-5 h-5 mr-1 text-blue-500" />, text: "색상 : 그레이🖤, 브라운🤎(1.74불가)" }
       ],
       recommendation: "합리적인 가격의 스핀코팅변색",
-      review: "🟢1.55:[-6.00-2.00, +4.00-2.00] 🔵1.60:[-6.00-2.00, +4.00-2.00]"
+      review: "🔵1.60:[-6.00-4.00, 원시 합도수 +4.00] 🟡1.67:[-8.00-2.00 -6.00-4.00, 원시 합도수 +6.00]  🟣1.74:[-10.00-2.00]"
     },
 	
 	
