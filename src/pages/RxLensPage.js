@@ -26,62 +26,46 @@ const CATEGORY_GROUPS = {
 	
 	
 	
-  바리락스: [
-    { name: "XRFit", variant: "기본" },
-    { name: "XR", variant: "기본" },
-    { name: "피지오", variant: "기본" },
-    { name: "컴포트맥스", variant: "KAN" },
+  프리미엄: [
+  
+     { name: "마이셀프", variant: "기본" },
+     { name: "MS프로파일", variant: "기본" },
+    
   ],
   
-  니콘: [
-    { name: "씨맥스Z", variant: "기본" },
-	{ name: "파워Z", variant: "기본" },
-    { name: "와이드Z", variant: "기본" },
-    { name: "로하스", variant: "기본" },
-	{ name: "어드밴스Z", variant: "기본" },
+  최고급형: [
+  
+     { name: "라이프스타일IND", variant: "기본" },
+	 { name: "라이프스타일", variant: "기본" },
+   
   ],
   
-  호야: [
-    { name: "MS프로파일", variant: "기본" },
-    { name: "라이프스타일", variant: "기본" },
-    { name: "발란시스KR", variant: "기본" },
-	{ name: "발란시스", variant: "기본" },
-    { name: "다이나믹프리미엄KR", variant: "기본" },
-    { name: "다이나믹써미트KR", variant: "기본" },
-	{ name: "AMM컨트롤", variant: "기본" },
-	{ name: "AMM메이리오", variant: "기본" },
-	{ name: "AM클래식", variant: "기본" },
+  고급형: [
+  
+     { name: "케미ST", variant: "기본" },
+     { name: "발란시스KR", variant: "기본" },
+     { name: "발란시스IND", variant: "기본" },
 
 	
   ],
   
-  밸런스형: [
-    { name: "E4", variant: "기본" },
-    { name: "E3", variant: "기본" },
-    { name: "E2", variant: "기본" },
-	{ name: "E1", variant: "기본" },
+  기본형: [
+  
+     { name: "N1", variant: "기본" },
+     { name: "N2", variant: "기본" },
   ],
-  
-  
-  
-  
   
   
   실속형: [
   
-    { name: "국산실속형", variant: "C0" },
-    { name: "국산실속형", variant: "C1" },
-    { name: "국산고급형", variant: "C4" },
-    { name: "국산고급형", variant: "C6" },
+     { name: "케미C1", variant: "기본" },
+     { name: "케미C4", variant: "기본" },
+	 { name: "E12", variant: "기본" },
+
     
   ],
   
-  펜탁스: [
-    { name: "마스터E", variant: "기본" },
-    { name: "슈퍼A", variant: "기본" },
-    { name: "스마트A", variant: "기본" },
-    { name: "퍼스트A", variant: "기본" },
-  ],
+  
 };
 
 /* =========================================================
@@ -91,23 +75,6 @@ const CATEGORY_GROUPS = {
    - key 는 추천규칙 DB(RECOMMENDATION_RULES)와 반드시 일치해야 함
    ========================================================= */
 const DATABASE_OPTIONS = [
-
-{
-    key: "ino",
-    title: "이천점 VIP 저도수 프로모션",
-    desc: "65세, 하이닉스, 공무원, 비테스코",
-    color:
-      "bg-red-100 border-red-300 text-red-900 hover:bg-red-200 hover:border-red-400",
-  },
-  
-  {
-    key: "inoh",
-    title: "이천점 VIP 고도수 프로모션",
-    desc: "65세, 하이닉스, 공무원, 비테스코",
-    color:
-      "bg-emerald-100 border-emerald-300 text-emerald-900 hover:bg-emerald-200 hover:border-emerald-400",
-  },
-
 
 {
     key: "VN",
