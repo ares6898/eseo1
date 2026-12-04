@@ -2505,7 +2505,7 @@ C1: {
         summary: "<양면복합설계> 64만명의 한국인Data 반영. 누진다초점의 근본적인 니즈충족. 편안하고 선명한 일상",
         goodFor: ["피로감없는 편안함", "2일이내적응 84%", "제품만족도 95%이상"],
         points: ["2일이내적응 84%", "제품만족도 95%이상"],
-        image: "/images/BC.jpg",
+        image: "/images/abkr.jpg",
         url: "https://www.hoyavision.com/kr/vision-products/progressive-lenses/hoyalux-balansis/",
 
         regularPrices: {
@@ -2562,12 +2562,21 @@ C1: {
 		  
         },
       },
+
+		  },
+  },
 	  
-	  인디비주얼: {
+	  발란시스IND: {
+    manufacturer: "호야",
+    desc: "적응이 쉬운 한국인 맞춤 누진다초점",
+    grade: "밸런스형",
+    badge: "프리미엄",
+    variants: {
+      기본: {
         summary: "<양면복합설계> 64만명의 한국인Data 반영. 누진다초점의 근본적인 니즈충족. 편안하고 선명한 일상",
         goodFor: ["피로감없는 편안함", "2일이내적응 84%", "제품만족도 95%이상"],
         points: ["2일이내적응 84%", "제품만족도 95%이상"],
-        image: "/images/BC.jpg",
+        image: "/images/abkr.jpg",
         url: "https://www.hoyavision.com/kr/vision-products/progressive-lenses/hoyalux-balansis/",
 
         regularPrices: {
@@ -2578,10 +2587,10 @@ C1: {
 		  
         },
         salePrices: {
-          "1.50": "45.5만원",
-          "1.60": "52.5만원",
-          "1.67": "59.5만원",
-		  "1.74": "73.5만원",
+          "1.50": "46만원",
+          "1.60": "52만원",
+          "1.67": "59만원",
+		  "1.74": "73만원",
         },
 
         tintRegularPrices: {
@@ -2591,9 +2600,9 @@ C1: {
 		  
         },
         tintSalePrices: {
-          "1.50": "2.5만원",
-          "1.60": "2.5만원",
-          "1.67": "2.5만원",
+          "1.50": "3만원",
+          "1.60": "3만원",
+          "1.67": "3만원",
 		  
         },
 
@@ -2640,7 +2649,7 @@ C1: {
         summary: "손쉽게 적응할 수 있도록 설계된 차세대 LifeStyle 렌즈. 모든것을 고객님께 맞춘 호야의 프리미엄 누진다초점.",
         goodFor: ["피로감없는 편안함", "완벽한 적응 성공률", "눈의피로를 획기적으로 감소"],
         points: ["최상의 시야", "흔들림현상 최소화"],
-        image: "/images/BP.jpg",
+        image: "/images/als4.jpg",
         url: "https://www.hoyavision.com/kr/vision-products/progressive-lenses/hoyaluxidlifestyle4/",
 
         regularPrices: {
@@ -2651,10 +2660,82 @@ C1: {
 		  
         },
         salePrices: {
-          "1.50": "52.5만원",
-          "1.60": "59.5만원",
-          "1.67": "66.5만원",
-		  "1.74": "80.5만원",
+          "1.50": "53만원",
+          "1.60": "59만원",
+          "1.67": "67만원",
+		  "1.74": "81만원",
+        },
+
+        tintRegularPrices: {
+          "1.50": "5만원",
+          "1.60": "5만원",
+          "1.67": "5만원",
+		  
+        },
+        tintSalePrices: {
+          "1.50": "3만원",
+          "1.60": "3만원",
+          "1.67": "3만원",
+		 
+        },
+
+        photoRegularPrices: {
+          "1.50": "20만원",
+          "1.60": "20만원",
+          "1.67": "20만원",
+		  
+        },
+        photoSalePrices: {
+          "1.50": "10만원",
+          "1.60": "10만원",
+          "1.67": "10만원",
+		  
+        },
+
+        premiumCoatingRegularPrices: {
+          "1.50": "5만원",
+          "1.60": "5만원",
+          "1.67": "5만원",
+		  
+        },
+        premiumCoatingSalePrices: {
+          
+          "1.50": "3만원",
+          "1.60": "3만원",
+          "1.67": "3만원",
+		  
+        },
+      },
+	  },
+  },
+
+
+
+	  라이프스타일IND: {
+    manufacturer: "호야",
+    desc: "편안하고 선명한 일상생활",
+    grade: "밸런스형",
+    badge: "프리미엄",
+    variants: {
+      기본: {
+        summary: "손쉽게 적응할 수 있도록 설계된 차세대 LifeStyle 렌즈. 도수와 안경테 고객님의 개인매개변수기반 설계로 나만을 위한 단 하나의 렌즈.",
+        goodFor: ["피로감없는 편안함", "완벽한 적응 성공률", "눈의피로를 획기적으로 감소"],
+        points: ["최상의 시야", "흔들림현상 최소화"],
+        image: "/images/als4i.jpg",
+        url: "https://www.hoyavision.com/kr/vision-products/progressive-lenses/hoyaluxidlifestyle4/",
+
+        regularPrices: {
+          "1.50": "90만원",
+          "1.60": "100만원",
+          "1.67": "110만원",
+		  "1.74": "120만원",
+		  
+        },
+        salePrices: {
+          "1.50": "63만원",
+          "1.60": "70만원",
+          "1.67": "77만원",
+		  "1.74": "84만원",
         },
 
         tintRegularPrices: {
@@ -2691,14 +2772,17 @@ C1: {
         },
         premiumCoatingSalePrices: {
           
-          "1.50": "2.5만원",
-          "1.60": "2.5만원",
-          "1.67": "2.5만원",
+          "1.50": "3만원",
+          "1.60": "3만원",
+          "1.67": "3만원",
 		  
         },
       },
 	  },
   },
+
+
+	
   
   MS프로파일: {
     manufacturer: "호야",
@@ -2707,10 +2791,10 @@ C1: {
     badge: "프리미엄",
     variants: {
       기본: {
-        summary: "2020년 옵티션에서 최고의 누진제품으로 선정. 모든 사람의 눈은 지문처럼 서로 다르고, 그에 따라 요구 사항이 다양합니다. 최적화된 안경렌즈를 위한 맞춤화",
+        summary: "2020년 옵티션에서 최고의 누진제품으로 선정. 마이셀프 다운그레이드 버전. 5가지 설계디자인으로 고객맞춤 설정",
         goodFor: ["최고의 누진제품", "선명함과 편안함", "디지털기기 사용시 피로감소"],
         points: ["완벽한 고객맞춤", "적응실패 없음"],
-        image: "/images/BX.jpg",
+        image: "/images/amyselfp.jpg",
         url: "https://www.hoyavision.com/kr/vision-products/progressive-lenses/hoyalux-mystyle-profile/",
 
         regularPrices: {
@@ -2721,10 +2805,10 @@ C1: {
 		  
         },
         salePrices: {
-          "1.50": "55만원",
-          "1.60": "60만원",
-          "1.67": "65만원",
-		  "1.74": "75만원",
+          "1.50": "77만원",
+          "1.60": "84만원",
+          "1.67": "91만원",
+		  "1.74": "105만원",
         },
 
         tintRegularPrices: {
@@ -2734,9 +2818,75 @@ C1: {
 		  
         },
         tintSalePrices: {
-          "1.50": "2.5만원",
-          "1.60": "2.5만원",
-          "1.67": "2.5만원",
+          "1.50": "2만원",
+          "1.60": "2만원",
+          "1.67": "2만원",
+		  
+        },
+
+        photoRegularPrices: {
+          "1.50": "20만원",
+          "1.60": "20만원",
+          "1.67": "20만원",
+		  
+        },
+        photoSalePrices: {
+          "1.50": "10만원",
+          "1.60": "10만원",
+          "1.67": "10만원",
+		  
+        },
+
+        premiumCoatingRegularPrices: {
+          
+		  
+        },
+        premiumCoatingSalePrices: {
+          
+          
+		  
+        },
+      },
+	  },
+  },
+
+	마이셀프: {
+    manufacturer: "호야",
+    desc: "섬세함의 철학",
+    grade: "밸런스형",
+    badge: "프리미엄",
+    variants: {
+      기본: {
+        summary: "2020년 옵티션에서 최고의 누진제품으로 선정. 모든 거리에서 선명하고 편안한 누진다초점렌즈",
+        goodFor: ["최고의 누진제품", "선명함과 편안함", "디지털기기 사용시 피로감소"],
+        points: ["완벽한 고객맞춤", "적응실패 없음"],
+        image: "/images/amyself.jpg",
+        url: "https://www.hoyavision.com/kr/vision-products/progressive-lenses/hoyalux-id-myself/",
+
+        regularPrices: {
+          "1.50": "170만원",
+          "1.60": "190만원",
+          "1.67": "230만원",
+		  "1.74": "270만원",
+		  
+        },
+        salePrices: {
+          "1.50": "119만원",
+          "1.60": "133만원",
+          "1.67": "161만원",
+		  "1.74": "189만원",
+        },
+
+        tintRegularPrices: {
+          "1.50": "5만원",
+          "1.60": "5만원",
+          "1.67": "5만원",
+		  
+        },
+        tintSalePrices: {
+          "1.50": "2만원",
+          "1.60": "2만원",
+          "1.67": "2만원",
 		  
         },
 
