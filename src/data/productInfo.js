@@ -3170,7 +3170,7 @@ C1: {
           "부담 없는 실속형 다초점.",
         goodFor: ["가벼운 근거리 작업", "가격 부담이 큰 고객", "입문형 누진다초점"],
         points: ["실속형", "부담 적은 선택", "기본 기능 중심"],
-        image: "/images/ac6.jpg",
+        image: "/images/ac1.jpg",
         url: null,
 
         regularPrices: {
@@ -3231,7 +3231,7 @@ C1: {
           "부담 없는 실속형 다초점.",
         goodFor: ["가벼운 근거리 작업", "가격 부담이 큰 고객", "입문형 누진다초점"],
         points: ["실속형", "부담 적은 선택", "기본 기능 중심"],
-        image: "/images/ac6.jpg",
+        image: "/images/ae1.jpg",
         url: null,
 
         regularPrices: {
